@@ -1,0 +1,87 @@
+body {
+  background-image: url(bg.jpg);
+   background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+     background-attachment: fixed;
+      background-color: #cccccc;
+
+  color: #f2f2f2;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  padding: 40px;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #2b0000, #800000);
+  box-shadow: 0 0 20px #ff0000;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.answers {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.answer-btn {
+  padding: 12px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #333;
+  color: #fff;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.answer-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #ff0000;
+}
+
+.correct {
+  animation: correctAnim 0.5s forwards;
+}
+
+.wrong {
+  animation: wrongAnim 0.5s forwards;
+}
+
+
+@keyframes correctAnim {
+  0% { transform: scale(1); box-shadow: 0 0 0 green; }
+  50% { transform: scale(1.2); box-shadow: 0 0 15px green; }
+  100% { transform: scale(1); box-shadow: 0 0 0 green; }
+}
+
+
+@keyframes wrongAnim {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-10px); }
+  50% { transform: translateX(10px); }
+  75% { transform: translateX(-10px); }
+  100% { transform: translateX(0); }
+}
+
+#next-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  background-color: #ff0000;
+  color: #fff;
+}
